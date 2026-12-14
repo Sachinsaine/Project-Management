@@ -1,0 +1,1011 @@
+.home {
+  width: 100%;
+  overflow-x: clip;
+  background: var(--surface);
+}
+.home section {
+  scroll-margin-top: 85px;
+}
+.home a:focus-visible,
+.home button:focus-visible {
+  outline: 3px solid var(--primary-light);
+  outline-offset: 2px;
+}
+
+.header {
+  width: 100%;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.navbar {
+  max-width: 1250px;
+  height: 76px;
+  padding: 0 24px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-primary);
+  font-size: 21px;
+  font-weight: 800;
+}
+.logoIcon {
+  width: 38px;
+  height: 38px;
+  background: var(--primary);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-size: 21px;
+}
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.navLinks > a,
+.footerColumn a {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: var(--transition);
+}
+.navLinks > a:hover,
+.footerColumn a:hover {
+  color: var(--primary);
+}
+.navActions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.loginBtn {
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 14px;
+}
+.signupBtn,
+.primaryBtn {
+  background: var(--primary);
+  color: white;
+  padding: 12px 21px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+.signupBtn:hover,
+.primaryBtn:hover {
+  background: var(--primary-hover);
+  color: white;
+  transform: translateY(-2px);
+}
+.menuToggle,
+.mobileActions {
+  display: none;
+}
+
+.hero {
+  max-width: 1250px;
+  min-height: 650px;
+  margin: auto;
+  padding: 78px 24px 90px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 55px;
+}
+.heroContent {
+  max-width: 540px;
+}
+.heroBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 14px;
+  background: var(--info-bg);
+  color: var(--primary);
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+.badgeDot {
+  width: 8px;
+  height: 8px;
+  background: var(--success);
+  border-radius: 50%;
+}
+.heroContent h1 {
+  font-size: clamp(38px, 4.5vw, 58px);
+  line-height: 1.13;
+  letter-spacing: -2px;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+.heroContent h1 span {
+  color: var(--primary);
+}
+.heroDescription {
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--text-secondary);
+  max-width: 490px;
+  margin-bottom: 30px;
+}
+.heroActions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.primaryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+.secondaryBtn {
+  padding: 12px 21px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: var(--transition);
+}
+.secondaryBtn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.heroNote {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 32px;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+.heroNote span {
+  color: var(--success);
+  font-weight: 700;
+  margin-right: -10px;
+}
+
+.heroVisual {
+  position: relative;
+  padding: 15px;
+  text-align: left;
+}
+.dashboardPreview {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  transform: rotate(1deg);
+}
+.previewHeader {
+  height: 58px;
+  padding: 0 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+}
+.previewLogo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.previewLogo span {
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: var(--primary);
+  border-radius: 6px;
+}
+.previewAvatar {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: var(--primary);
+  font-size: 10px;
+  font-weight: 600;
+}
+.previewBody {
+  display: grid;
+  grid-template-columns: 145px minmax(0, 1fr);
+  min-height: 340px;
+}
+.previewSidebar {
+  padding: 20px 10px;
+  background: #f8fafc;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  font-size: 10px;
+  color: var(--text-secondary);
+}
+.sidebarActive {
+  color: var(--primary);
+  font-weight: 700;
+  background: var(--info-bg);
+  padding: 8px;
+  border-radius: 6px;
+}
+.previewMain {
+  padding: 20px 15px;
+  min-width: 0;
+}
+.previewWelcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.previewWelcome h3 {
+  font-size: 15px;
+}
+.previewWelcome p {
+  font-size: 9px;
+  margin-top: 3px;
+}
+.previewWelcome > span {
+  background: var(--primary);
+  color: white;
+  padding: 7px 9px;
+  border-radius: 5px;
+  font-size: 9px;
+  white-space: nowrap;
+}
+.previewStats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-bottom: 24px;
+}
+.statCard {
+  padding: 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+}
+.statCard span {
+  font-size: 9px;
+  color: var(--text-secondary);
+}
+.statCard strong {
+  font-size: 22px;
+  color: var(--text-primary);
+  margin: 3px 0;
+}
+.statCard small {
+  font-size: 8px;
+  color: var(--text-secondary);
+}
+.previewProjectTitle {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 10px;
+}
+.previewProjectTitle span {
+  color: var(--primary);
+}
+.previewProject {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 11px 0;
+  border-top: 1px solid var(--border);
+}
+.projectInfo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+.projectInfo div {
+  min-width: 0;
+}
+.projectInfo strong,
+.projectInfo small {
+  display: block;
+}
+.projectInfo strong {
+  font-size: 9px;
+}
+.projectInfo small {
+  font-size: 8px;
+  color: var(--text-secondary);
+}
+.projectIcon {
+  width: 28px;
+  height: 28px;
+  background: var(--info-bg);
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.statusProgress,
+.statusDone,
+.statusPending {
+  font-size: 8px;
+  font-weight: 600;
+  padding: 5px 7px;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+.statusProgress {
+  color: var(--primary);
+  background: var(--info-bg);
+}
+.statusDone {
+  color: var(--success);
+  background: var(--success-bg);
+}
+.statusPending {
+  color: #92400e;
+  background: var(--warning-bg);
+}
+.floatingCard {
+  position: absolute;
+  bottom: -15px;
+  left: -15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 18px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow-lg);
+}
+.floatingCard > span {
+  background: var(--success-bg);
+  color: var(--success);
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-weight: 700;
+}
+.floatingCard strong,
+.floatingCard small {
+  display: block;
+}
+.floatingCard strong {
+  font-size: 11px;
+}
+.floatingCard small {
+  font-size: 9px;
+  color: var(--text-secondary);
+}
+
+.featuresSection,
+.workflowSection,
+.faqSection {
+  padding: 95px 24px;
+}
+.sectionHeading {
+  max-width: 650px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+.sectionLabel {
+  display: inline-block;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 14px;
+}
+.sectionHeading h2,
+.benefitsContent h2 {
+  font-size: clamp(27px, 3vw, 38px);
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+.sectionHeading p,
+.benefitsContent > p {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.featuresSection {
+  background: #f8fafc;
+}
+.featuresGrid {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.featureCard {
+  padding: 30px 25px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  transition: var(--transition);
+}
+.featureCard:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-light);
+}
+.featureIcon {
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  background: var(--info-bg);
+  border-radius: 12px;
+  font-size: 22px;
+  margin-bottom: 22px;
+}
+.featureCard h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+.featureCard p {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.workflowSection {
+  background: white;
+}
+.stepsGrid {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 36px;
+}
+.stepCard {
+  position: relative;
+  padding: 25px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.stepNumber {
+  display: inline-block;
+  color: var(--primary);
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+.stepCard h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+.stepCard p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.8;
+}
+.stepArrow {
+  position: absolute;
+  left: 100%;
+  top: 50%;
+  width: 36px;
+  margin-left: 1px;
+  transform: translateY(-50%);
+  text-align: center;
+  color: var(--primary);
+  font-size: 22px;
+  line-height: 1;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.benefitsSection {
+  padding: 100px 24px;
+  background: #f8fafc;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+.benefitsContent {
+  max-width: 530px;
+  justify-self: end;
+}
+.benefitsContent h2 {
+  margin-bottom: 20px;
+}
+.benefitList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 28px 0 32px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.benefitList div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.benefitList span {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--success-bg);
+  color: var(--success);
+  font-weight: 700;
+}
+.benefitsVisual {
+  position: relative;
+  max-width: 520px;
+  width: 100%;
+  justify-self: start;
+  padding: 20px;
+}
+.progressCard {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 28px;
+  box-shadow: var(--shadow-md);
+}
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+.progressHeader small {
+  font-size: 10px;
+  color: var(--text-secondary);
+  letter-spacing: 1px;
+}
+.progressHeader h3 {
+  font-size: 17px;
+  margin-top: 8px;
+}
+.progressHeader > span {
+  color: var(--success);
+  background: var(--success-bg);
+  padding: 5px 10px;
+  height: fit-content;
+  font-size: 10px;
+  border-radius: 20px;
+}
+.progressDetails {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0 12px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.progressDetails strong {
+  color: var(--primary);
+  font-size: 16px;
+}
+.progressTrack {
+  height: 9px;
+  background: var(--info-bg);
+  border-radius: 20px;
+  overflow: hidden;
+}
+.progressFill {
+  width: 75%;
+  height: 100%;
+  background: var(--primary);
+  border-radius: 20px;
+}
+.progressFooter {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+.progressFooter strong,
+.progressFooter small {
+  display: block;
+}
+.progressFooter strong {
+  font-size: 20px;
+}
+.progressFooter small {
+  font-size: 10px;
+  color: var(--text-secondary);
+}
+.taskCard {
+  position: absolute;
+  bottom: -15px;
+  right: -5px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow-md);
+}
+.taskCheck {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--success-bg);
+  color: var(--success);
+}
+.taskCard strong,
+.taskCard small {
+  display: block;
+}
+.taskCard strong {
+  font-size: 11px;
+}
+.taskCard small {
+  color: var(--text-secondary);
+  font-size: 9px;
+}
+
+.faqSection {
+  background: white;
+}
+.faqList {
+  max-width: 800px;
+  margin: auto;
+}
+.faqItem {
+  border-bottom: 1px solid var(--border);
+}
+.faqQuestion {
+  width: 100%;
+  padding: 22px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  background: transparent;
+  border: 0;
+  color: var(--text-primary);
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+}
+.faqQuestion span {
+  color: var(--primary);
+  font-size: 24px;
+  flex-shrink: 0;
+}
+.faqAnswer {
+  padding: 0 5px 22px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.ctaSection {
+  margin: 0 auto;
+  padding: 75px 24px;
+  background: var(--primary-dark);
+  text-align: center;
+}
+.ctaContent {
+  max-width: 700px;
+  margin: auto;
+}
+.ctaContent h2 {
+  color: white;
+  font-size: clamp(27px, 3vw, 38px);
+  line-height: 1.3;
+  margin-bottom: 18px;
+}
+.ctaContent p {
+  color: #dbeafe;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 25px;
+  border-radius: var(--radius-md);
+  background: white;
+  color: var(--primary-dark);
+  font-size: 14px;
+  font-weight: 700;
+  transition: var(--transition);
+}
+.ctaButton:hover {
+  background: #dbeafe;
+  color: var(--primary-dark);
+  transform: translateY(-3px);
+}
+
+.footer {
+  background: white;
+  padding: 65px 24px 0;
+}
+.footerMain {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 45px;
+  padding-bottom: 50px;
+}
+.footerBrand p {
+  max-width: 270px;
+  margin-top: 18px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+.footerColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+.footerColumn h4 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+.footerColumn p {
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.8;
+}
+.footerColumn a {
+  font-size: 13px;
+}
+.footerColumn .footerLink {
+  color: var(--primary);
+  font-weight: 600;
+}
+.footerBottom {
+  max-width: 1150px;
+  margin: auto;
+  border-top: 1px solid var(--border);
+  padding: 22px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+.footerBottom p {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+@media (max-width: 1000px) {
+  .hero {
+    gap: 30px;
+    padding-top: 70px;
+  }
+  .heroContent h1 {
+    font-size: 43px;
+  }
+  .featuresGrid,
+  .stepsGrid,
+  .footerMain {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .stepArrow {
+    display: none;
+  }
+  .stepCard:nth-child(odd) .stepArrow {
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    height: 68px;
+  }
+  .menuToggle {
+    display: block;
+    background: transparent;
+    border: 0;
+    color: var(--text-primary);
+    font-size: 25px;
+  }
+  .navActions {
+    display: none;
+  }
+  .navLinks {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    width: 100%;
+    max-height: calc(100vh - 68px);
+    overflow-y: auto;
+    padding: 25px 24px;
+    background: white;
+    border-top: 1px solid var(--border);
+    box-shadow: var(--shadow-md);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+  }
+  .navLinksOpen {
+    display: flex;
+  }
+  .mobileActions {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 70px 24px 90px;
+    text-align: center;
+  }
+  .heroContent {
+    margin: auto;
+  }
+  .heroDescription {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .heroActions,
+  .heroNote {
+    justify-content: center;
+  }
+  .heroVisual {
+    max-width: 570px;
+    width: 100%;
+    margin: auto;
+  }
+  .benefitsSection {
+    grid-template-columns: 1fr;
+    gap: 55px;
+    padding: 75px 24px;
+  }
+  .benefitsContent,
+  .benefitsVisual {
+    justify-self: center;
+  }
+  .featuresSection,
+  .workflowSection,
+  .faqSection {
+    padding: 75px 24px;
+  }
+}
+
+@media (max-width: 550px) {
+  .heroContent h1 {
+    font-size: 36px;
+    letter-spacing: -1px;
+  }
+  .heroDescription {
+    font-size: 14px;
+  }
+  .heroNote {
+    gap: 10px;
+    font-size: 10px;
+  }
+  .previewBody {
+    grid-template-columns: 90px minmax(0, 1fr);
+    min-height: 310px;
+  }
+  .previewSidebar {
+    padding: 15px 6px;
+    font-size: 8px;
+  }
+  .previewMain {
+    padding: 15px 8px;
+  }
+  .previewWelcome h3 {
+    font-size: 12px;
+  }
+  .previewWelcome > span {
+    font-size: 7px;
+    padding: 6px;
+  }
+  .previewProject {
+    align-items: flex-start;
+  }
+  .statusProgress,
+  .statusDone,
+  .statusPending {
+    font-size: 7px;
+    padding: 4px;
+  }
+  .floatingCard {
+    left: 0;
+    bottom: -25px;
+    padding: 10px;
+  }
+  .featuresGrid,
+  .stepsGrid {
+    grid-template-columns: 1fr;
+  }
+  .stepCard .stepArrow {
+    display: block;
+    left: 50%;
+    top: 100%;
+    margin: 0;
+    height: 36px;
+    line-height: 36px;
+    transform: translateX(-50%) rotate(90deg);
+  }
+  .sectionHeading {
+    margin-bottom: 35px;
+  }
+  .sectionHeading h2 {
+    font-size: 27px;
+  }
+  .progressCard {
+    padding: 18px;
+  }
+  .progressFooter {
+    gap: 5px;
+  }
+  .progressFooter strong {
+    font-size: 16px;
+  }
+  .progressFooter small {
+    font-size: 8px;
+  }
+  .taskCard {
+    right: 0;
+  }
+  .footerMain {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 20px;
+  }
+  .footerBrand {
+    grid-column: 1 / -1;
+  }
+  .footerBottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home *,
+  .home *::before,
+  .home *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
