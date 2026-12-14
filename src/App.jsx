@@ -1,11 +1,13 @@
 import { BrowserRouter } from "react-router-dom";
 import "./App.css";
-import HomePage from "./components/pages/Homepage/Homepage";
+import Home from "./Pages/Homepage/Homepage";
+import { Navbar } from "./components/Navbar/Navbar";
 
 function App() {
   return (
     <BrowserRouter>
-      <HomePage />
+      <Navbar />
+      <Home />
     </BrowserRouter>
   );
 }
