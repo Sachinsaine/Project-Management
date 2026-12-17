@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import styles from "./Homepage.module.css";
+import { ParticlesBackground } from "../../components/ParticlesBackground/ParticlesBackground";
 
 function Home() {
   const [activeFaq, setActiveFaq] = useState(null);
@@ -99,130 +100,140 @@ function Home() {
   return (
     <div className={styles.home}>
       <main>
-        {/* HERO SECTION */}
-        <section id="home" className={styles.hero}>
-          <div className={styles.heroContent}>
-            <div className={styles.heroBadge}>
-              <span className={styles.badgeDot}></span>
-              Your workspace, organized
-            </div>
-
-            <h1>
-              Manage Projects.
-              <span> Achieve More.</span>
-            </h1>
-
-            <p className={styles.heroDescription}>
-              Plan your projects, organize tasks, collaborate with your team and
-              track progress — all from one simple workspace.
-            </p>
-
-            <div className={styles.heroActions}>
-              <Link to="/register" className={styles.primaryBtn}>
-                Get Started Free <span>→</span>
-              </Link>
-
-              <a href="#features" className={styles.secondaryBtn}>
-                Explore Features
-              </a>
-            </div>
-
-            <div className={styles.heroNote}>
-              <span>✓</span> Organize your work
-              <span>✓</span> Stay on track
-              <span>✓</span> Work together
-            </div>
+        <section id="home" className={styles.heroSection}>
+          <div className={styles.particles}>
+            <ParticlesBackground />
           </div>
 
-          {/* DASHBOARD PREVIEW */}
-          <div className={styles.heroVisual}>
-            <div className={styles.dashboardPreview}>
-              <div className={styles.previewHeader}>
-                <div>
-                  <div className={styles.previewLogo}>
-                    <span>P</span> ProjectFlow
-                  </div>
-                </div>
-                <div className={styles.previewAvatar}>JD</div>
+          <div className={styles.hero}>
+            <div className={styles.heroContent}>
+              <div className={styles.heroBadge}>
+                <span className={styles.badgeDot}></span>
+                Your workspace, organized
               </div>
 
-              <div className={styles.previewBody}>
-                <div className={styles.previewSidebar}>
-                  <div className={styles.sidebarActive}>▦ Dashboard</div>
-                  <div>▣ Projects</div>
-                  <div>☑ My Tasks</div>
-                  <div>♙ Team</div>
-                  <div>⚙ Settings</div>
-                </div>
+              <h1>
+                Manage Projects.
+                <span> Achieve More.</span>
+              </h1>
 
-                <div className={styles.previewMain}>
-                  <div className={styles.previewWelcome}>
-                    <div>
-                      <h3>Welcome back!</h3>
-                      <p>Here is your workspace overview.</p>
-                    </div>
-                    <span>+ New Project</span>
-                  </div>
+              <p className={styles.heroDescription}>
+                Plan your projects, organize tasks, collaborate with your team
+                and track progress — all from one simple workspace.
+              </p>
 
-                  <div className={styles.previewStats}>
-                    <div className={styles.statCard}>
-                      <span>Total Projects</span>
-                      <strong>12</strong>
-                      <small>Projects created</small>
-                    </div>
-                    <div className={styles.statCard}>
-                      <span>Total Tasks</span>
-                      <strong>48</strong>
-                      <small>Tasks created</small>
-                    </div>
-                  </div>
+              <div className={styles.heroActions}>
+                <Link to="/register" className={styles.primaryBtn}>
+                  Get Started Free <span>→</span>
+                </Link>
+                <a href="#features" className={styles.secondaryBtn}>
+                  Explore Features
+                </a>
+              </div>
 
-                  <div className={styles.previewProjectTitle}>
-                    <strong>Recent Projects</strong>
-                    <span>View all →</span>
-                  </div>
-
-                  <div className={styles.previewProject}>
-                    <div className={styles.projectInfo}>
-                      <span className={styles.projectIcon}>W</span>
-                      <div>
-                        <strong>Website Redesign</strong>
-                        <small>12 tasks</small>
-                      </div>
-                    </div>
-                    <span className={styles.statusProgress}>In Progress</span>
-                  </div>
-
-                  <div className={styles.previewProject}>
-                    <div className={styles.projectInfo}>
-                      <span className={styles.projectIcon}>M</span>
-                      <div>
-                        <strong>Mobile Application</strong>
-                        <small>8 tasks</small>
-                      </div>
-                    </div>
-                    <span className={styles.statusDone}>Completed</span>
-                  </div>
-
-                  <div className={styles.previewProject}>
-                    <div className={styles.projectInfo}>
-                      <span className={styles.projectIcon}>D</span>
-                      <div>
-                        <strong>Dashboard Development</strong>
-                        <small>15 tasks</small>
-                      </div>
-                    </div>
-                    <span className={styles.statusPending}>Pending</span>
-                  </div>
-                </div>
+              <div className={styles.heroNote}>
+                <span>
+                  <b>✓</b> Organize your work
+                </span>
+                <span>
+                  <b>✓</b> Stay on track
+                </span>
+                <span>
+                  <b>✓</b> Work together
+                </span>
               </div>
             </div>
 
-            <div className={styles.floatingCard}>
-              <span>✓</span>
-              <div>
-                <strong>Task completed!</strong>
-                <small>Great work, keep going.</small>
+            {/* DASHBOARD PREVIEW: keep your existing block exactly as it is */}
+            <div className={styles.heroVisual}>
+              <div className={styles.dashboardPreview}>
+                <div className={styles.previewHeader}>
+                  <div>
+                    <div className={styles.previewLogo}>
+                      <span>P</span> ProjectFlow
+                    </div>
+                  </div>
+                  <div className={styles.previewAvatar}>JD</div>
+                </div>
+
+                <div className={styles.previewBody}>
+                  <div className={styles.previewSidebar}>
+                    <div className={styles.sidebarActive}>▦ Dashboard</div>
+                    <div>▣ Projects</div>
+                    <div>☑ My Tasks</div>
+                    <div>♙ Team</div>
+                    <div>⚙ Settings</div>
+                  </div>
+
+                  <div className={styles.previewMain}>
+                    <div className={styles.previewWelcome}>
+                      <div>
+                        <h3>Welcome back!</h3>
+                        <p>Here is your workspace overview.</p>
+                      </div>
+                      <span>+ New Project</span>
+                    </div>
+
+                    <div className={styles.previewStats}>
+                      <div className={styles.statCard}>
+                        <span>Total Projects</span>
+                        <strong>12</strong>
+                        <small>Projects created</small>
+                      </div>
+                      <div className={styles.statCard}>
+                        <span>Total Tasks</span>
+                        <strong>48</strong>
+                        <small>Tasks created</small>
+                      </div>
+                    </div>
+
+                    <div className={styles.previewProjectTitle}>
+                      <strong>Recent Projects</strong>
+                      <span>View all →</span>
+                    </div>
+
+                    <div className={styles.previewProject}>
+                      <div className={styles.projectInfo}>
+                        <span className={styles.projectIcon}>W</span>
+                        <div>
+                          <strong>Website Redesign</strong>
+                          <small>12 tasks</small>
+                        </div>
+                      </div>
+                      <span className={styles.statusProgress}>In Progress</span>
+                    </div>
+
+                    <div className={styles.previewProject}>
+                      <div className={styles.projectInfo}>
+                        <span className={styles.projectIcon}>M</span>
+                        <div>
+                          <strong>Mobile Application</strong>
+                          <small>8 tasks</small>
+                        </div>
+                      </div>
+                      <span className={styles.statusDone}>Completed</span>
+                    </div>
+
+                    <div className={styles.previewProject}>
+                      <div className={styles.projectInfo}>
+                        <span className={styles.projectIcon}>D</span>
+                        <div>
+                          <strong>Dashboard Development</strong>
+                          <small>15 tasks</small>
+                        </div>
+                      </div>
+                      <span className={styles.statusPending}>Pending</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className={styles.floatingCard}>
+                <span>✓</span>
+                <div>
+                  <strong>Task completed!</strong>
+                  <small>Great work, keep going.</small>
+                </div>
               </div>
             </div>
           </div>

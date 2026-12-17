@@ -730,6 +730,30 @@
   font-size: 12px;
 }
 
+.heroSection {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.particles {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.hero {
+  position: relative;
+  z-index: 1;
+  max-width: 1250px;
+  min-height: 650px;
+  margin: auto;
+  padding: 78px 24px 90px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 55px;
+}
+
 @media (max-width: 1000px) {
   .hero {
     gap: 30px;
