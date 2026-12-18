@@ -13,14 +13,12 @@ const app = express();
 app.use(express.json());
 app.use(cookieParser());
 
-// Routes
 const projectRoutes = require("./routes/ProjectRoutes");
 app.use("/api/projects", projectRoutes);
 
 const userRoutes = require("./routes/AuthRoutes");
 app.use("/api/auth", userRoutes);
 
-// Connect MongoDB first, then start server
 const startServer = async () => {
   try {
     await connectDB();
