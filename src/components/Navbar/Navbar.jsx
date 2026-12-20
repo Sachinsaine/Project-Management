@@ -48,7 +48,7 @@ export const Navbar = () => {
                 Login
               </Link>
               <Link
-                to="/register"
+                to="/sign-up"
                 className={styles.signupBtn}
                 onClick={closeMenu}
               >
@@ -61,7 +61,7 @@ export const Navbar = () => {
             <Link to="/login" className={styles.loginBtn}>
               Login
             </Link>
-            <Link to="/register" className={styles.signupBtn}>
+            <Link to="/sign-up" className={styles.signupBtn}>
               Get Started
             </Link>
           </div>
