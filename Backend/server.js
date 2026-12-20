@@ -1,6 +1,7 @@
 /* eslint-disable no-undef */
 require("dotenv").config();
 const dns = require("dns");
+const cors = require("cors");
 
 dns.setServers(["8.8.8.8", "8.8.4.4"]);
 
@@ -9,6 +10,13 @@ const connectDB = require("./config/db");
 const cookieParser = require("cookie-parser");
 
 const app = express();
+
+app.use(
+  cors({
+    origin: "http://localhost:5173",
+    credentials: true,
+  }),
+);
 
 app.use(express.json());
 app.use(cookieParser());
