@@ -235,7 +235,7 @@ export const Signup = () => {
           </form>
 
           <p className={styles.switchText}>
-            Already have an account? <Link to="/sign-in">SignIn</Link>
+            Already have an account? <Link to="/signin">SignIn</Link>
           </p>
         </div>
       </main>

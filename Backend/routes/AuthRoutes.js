@@ -7,9 +7,11 @@ const {
   UserSignUp,
   UserSignIn,
   getMe,
+  UserLogout,
 } = require("../controller/AuthController");
 router.post("/signup", UserSignUp);
 router.post("/signin", UserSignIn);
 router.get("/me", getMe);
+router.post("/logout", UserLogout);
 
 module.exports = router;

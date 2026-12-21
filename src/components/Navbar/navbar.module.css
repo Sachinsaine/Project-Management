@@ -61,7 +61,8 @@
   font-size: 14px;
 }
 .signupBtn,
-.primaryBtn {
+.primaryBtn,
+.logoutBtn {
   background: var(--primary);
   color: white;
   padding: 12px 21px;
@@ -71,6 +72,7 @@
   transition: var(--transition);
 }
 .signupBtn:hover,
+.logoutBtn:hover,
 .primaryBtn:hover {
   background: var(--primary-hover);
   color: white;
@@ -79,4 +81,13 @@
 .menuToggle,
 .mobileActions {
   display: none;
+}
+.logoutBtn {
+  border: none;
+  padding: 14px 21px;
+}
+.activeLink {
+  color: #2563eb;
+  font-weight: 700;
+  border-bottom: 2px solid #2563eb;
 }

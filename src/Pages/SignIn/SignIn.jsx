@@ -94,7 +94,7 @@ export const SignIn = () => {
       const result = await response.json();
 
       if (!response.ok) {
-        toast.error(result.message || "Failed to SignIn");
+        toast.error(result.message || "SignIn Failed");
         return;
       }
       setUser(result.user);
@@ -195,7 +195,7 @@ export const SignIn = () => {
           </form>
 
           <p className={styles.switchText}>
-            New to ProjectFlow? <Link to="/sign-up">Create an account</Link>
+            New to ProjectFlow? <Link to="/signup">Create an account</Link>
           </p>
         </div>
       </main>
