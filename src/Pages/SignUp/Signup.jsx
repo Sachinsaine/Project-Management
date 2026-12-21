@@ -146,10 +146,10 @@ export const Signup = () => {
                 placeholder="John Doe"
                 {...register("name")}
               />
+              {errors.name && (
+                <small className={styles.error}>{errors.name.message}</small>
+              )}
             </div>
-            {errors.name && (
-              <small className={styles.error}>{errors.name.message}</small>
-            )}
 
             <div className={styles.field}>
               <label htmlFor="email">Work email</label>
@@ -159,10 +159,10 @@ export const Signup = () => {
                 placeholder="you@company.com"
                 {...register("email")}
               />
+              {errors.email && (
+                <small className={styles.error}>{errors.email.message}</small>
+              )}
             </div>
-            {errors.email && (
-              <small className={styles.error}>{errors.email.message}</small>
-            )}
 
             <div className={styles.field}>
               <label htmlFor="password">Password</label>
@@ -181,10 +181,12 @@ export const Signup = () => {
                   {password ? <FiEye /> : <FiEyeOff />}
                 </button>
               </div>
+              {errors.password && (
+                <small className={styles.error}>
+                  {errors.password.message}
+                </small>
+              )}
             </div>
-            {errors.password && (
-              <small className={styles.error}>{errors.password.message}</small>
-            )}
 
             <div className={styles.field}>
               <label htmlFor="confirmPassword">Confirm password</label>
@@ -203,12 +205,12 @@ export const Signup = () => {
                   {confirmPassword ? <FiEye /> : <FiEyeOff />}
                 </button>
               </div>
+              {errors.confirmPassword && (
+                <small className={styles.error}>
+                  {errors.confirmPassword.message}
+                </small>
+              )}
             </div>
-            {errors.confirmPassword && (
-              <small className={styles.error}>
-                {errors.confirmPassword.message}
-              </small>
-            )}
 
             <div className={styles.field}>
               <label className={styles.check}>
@@ -218,10 +220,10 @@ export const Signup = () => {
                   <a href="/privacy">Privacy Policy</a>.
                 </span>
               </label>
+              {errors.agree && (
+                <small className={styles.error}>{errors.agree.message}</small>
+              )}
             </div>
-            {errors.agree && (
-              <small className={styles.error}>{errors.agree.message}</small>
-            )}
 
             <button
               type="submit"

@@ -3,8 +3,13 @@ const express = require("express");
 
 const router = express.Router();
 
-const { UserSignUp, UserSignIn } = require("../controller/AuthController");
+const {
+  UserSignUp,
+  UserSignIn,
+  getMe,
+} = require("../controller/AuthController");
 router.post("/signup", UserSignUp);
 router.post("/signin", UserSignIn);
+router.get("/me", getMe);
 
 module.exports = router;

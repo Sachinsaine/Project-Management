@@ -44,25 +44,19 @@ export const Navbar = () => {
             </a>
 
             <div className={styles.mobileActions}>
-              <Link to="/login" className={styles.loginBtn} onClick={closeMenu}>
-                Login
-              </Link>
               <Link
-                to="/sign-up"
+                to="/sign-in"
                 className={styles.signupBtn}
                 onClick={closeMenu}
               >
-                Get Started
+                SingIn
               </Link>
             </div>
           </div>
 
           <div className={styles.navActions}>
-            <Link to="/login" className={styles.loginBtn}>
-              Login
-            </Link>
-            <Link to="/sign-up" className={styles.signupBtn}>
-              Get Started
+            <Link to="/sign-in" className={styles.signupBtn}>
+              SignIn
             </Link>
           </div>
         </nav>

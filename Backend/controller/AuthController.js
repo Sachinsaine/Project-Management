@@ -111,4 +111,22 @@ const UserSignIn = async (req, res) => {
     });
   }
 };
-module.exports = { UserSignUp, UserSignIn };
+
+const getMe = async (req, res) => {
+  try {
+    const user = await UserAuth.User.findById(req.user.id).select("-password");
+
+    if (!user.ok) {
+      return res.status(404).json({
+        message: "User not found",
+      });
+    }
+
+    return res.status(200).json({ user });
+  } catch (error) {
+    return res.status(500).json({
+      message: error.message || "Failed to get user",
+    });
+  }
+};
+module.exports = { UserSignUp, UserSignIn, getMe };
